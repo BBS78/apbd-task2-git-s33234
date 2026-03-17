@@ -21,6 +21,8 @@ namespace APBD_TASK2.Database
         private Singleton() { }
 
         //TODO: add collections for items in the exercise
-        //public List<Class> Class { get; } = new();
+        public List<Class> EquipmentList { get; } = new();
+
+        public List<Class> UserList { get; } = new();
     }
 }
